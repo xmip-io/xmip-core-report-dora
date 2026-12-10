@@ -29,6 +29,7 @@ use report_exposure::{Exposure, Reach};
 use report_safeguard::{Audited, Backup, Duty, Identified, Patched, Roles, SecondFactor};
 
 /// DORA.
+#[derive(Clone, Copy, Debug)]
 pub struct Dora;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[

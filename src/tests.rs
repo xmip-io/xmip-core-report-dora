@@ -10,7 +10,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn the_register_of_information_is_the_entitys_and_closed_outside() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(Dora));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&Dora);
     let register = probed
         .requirement("Register of information")
         .expect("asked");
